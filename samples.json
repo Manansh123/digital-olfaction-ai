@@ -1,0 +1,114 @@
+{
+  "coffee": [
+    {
+      "name": "Furfuryl mercaptan",
+      "smiles": "SCc1ccco1"
+    },
+    {
+      "name": "2-Ethyl-3,5-dimethylpyrazine",
+      "smiles": "CCc1nc(C)cnc1C"
+    },
+    {
+      "name": "2-Methylpyrazine",
+      "smiles": "Cc1cnccn1"
+    },
+    {
+      "name": "Furaneol",
+      "smiles": "CC1OC(C)=C(O)C1=O"
+    },
+    {
+      "name": "Caffeine",
+      "smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C"
+    }
+  ],
+  "vanilla candle": [
+    {
+      "name": "Vanillin",
+      "smiles": "COc1cc(C=O)ccc1O"
+    },
+    {
+      "name": "Ethyl vanillin",
+      "smiles": "CCOc1cc(C=O)ccc1O"
+    },
+    {
+      "name": "Coumarin",
+      "smiles": "O=c1ccc2ccccc2o1"
+    },
+    {
+      "name": "Acetovanillone",
+      "smiles": "CC(=O)c1ccc(O)c(OC)c1"
+    }
+  ],
+  "mint": [
+    {
+      "name": "L-Menthol",
+      "smiles": "CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O"
+    },
+    {
+      "name": "L-Carvone",
+      "smiles": "CC1=CC[C@H](CC1=O)C(=C)C"
+    },
+    {
+      "name": "Menthone",
+      "smiles": "CC(C)C1CCC(C)CC1=O"
+    },
+    {
+      "name": "Eucalyptol",
+      "smiles": "CC1(C)C2CCC(C)(CC2)O1"
+    }
+  ],
+  "lemon": [
+    {
+      "name": "D-Limonene",
+      "smiles": "CC1=CCC(CC1)C(=C)C"
+    },
+    {
+      "name": "Citral",
+      "smiles": "CC(=CCC/C(=C/C=O)/C)C"
+    },
+    {
+      "name": "Gamma-terpinene",
+      "smiles": "CC(C)C1=CCC(=CC1)C"
+    },
+    {
+      "name": "Linalool",
+      "smiles": "CC(=CCCC(C)(C=C)O)C"
+    }
+  ],
+  "banana": [
+    {
+      "name": "Isoamyl acetate",
+      "smiles": "CC(C)CCOC(=O)C"
+    },
+    {
+      "name": "Isobutyl acetate",
+      "smiles": "CC(C)COC(=O)C"
+    },
+    {
+      "name": "Butyl acetate",
+      "smiles": "CCCCOC(=O)C"
+    },
+    {
+      "name": "Ethyl butyrate",
+      "smiles": "CCCC(=O)OCC"
+    }
+  ],
+  "wood smoke": [
+    {
+      "name": "Guaiacol",
+      "smiles": "COc1ccccc1O"
+    },
+    {
+      "name": "Syringol",
+      "smiles": "COc1cccc(OC)c1O"
+    },
+    {
+      "name": "4-Methylguaiacol",
+      "smiles": "Cc1ccc(O)c(OC)c1"
+    },
+    {
+      "name": "o-Cresol",
+      "smiles": "Cc1ccccc1O"
+    }
+  ]
+}
