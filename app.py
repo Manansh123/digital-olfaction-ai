@@ -99,6 +99,14 @@ st.set_page_config(
     layout="wide",
 )
 
+st.markdown("""
+    <style>
+        #MainMenu {visibility: hidden;}
+        header {visibility: hidden;}
+        footer {visibility: hidden;}
+    </style>
+""", unsafe_allow_html=True)
+
 
 @st.cache_data
 def load_samples() -> dict[str, list[dict[str, str]]]:
