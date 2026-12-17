@@ -94,7 +94,7 @@ def build_everyday_items(samples_path: Path = SAMPLES_PATH) -> dict[str, dict[st
 EVERYDAY_ITEMS: dict[str, dict[str, object]] = build_everyday_items()
 
 st.set_page_config(
-    page_title="AI That Can Smell — Digital Olfaction",
+    page_title="AI That Can Smell",
     page_icon="👃",
     layout="wide",
 )
